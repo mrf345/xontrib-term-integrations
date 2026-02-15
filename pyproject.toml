@@ -7,8 +7,8 @@ dev = [
 [tool.pdm.build]
 includes = ["xontrib", "xontrib_term_integrations"]
 [build-system]
-requires = ["pdm-pep517>=1.0.0"]
-build-backend = "pdm.pep517.api"
+requires = ["pdm-backend"]
+build-backend = "pdm.backend.api"
 
 
 [project]
